@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Beautiful Login Form</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#109c77,#7bad16,#6e0202);
+    overflow:hidden;
+}
+
+.container{
+    width:950px;
+    height:550px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+
+}
+
+.left-side{
+    width:50%;
+    position:relative;
+}
+
+.left-side img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.1)
+    );
+}
+
+.text-content{
+    position:absolute;
+    bottom:40px;
+    left:35px;
+    color:white;
+}
+
+.text-content h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.text-content p{
+    width:80%;
+    line-height:1.6;
+    font-size:14px;
+}
+
+.right-side{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+.login-box{
+    width:80%;
+}
+
+.logo{
+    font-size:38px;
+    font-weight:700;
+    color:#2ecc71;
+    margin-bottom:10px;
+    margin-top: 20PX;
+}
+
+.welcome{
+    color:#666;
+    margin-bottom:35px;
+}
+
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+    color:#333;
+}
+
+.input-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#f2f2f2;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.input-box input:focus{
+    outline:none;
+    background:#e8fdf1;
+    border:2px solid #2ecc71;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#2ecc71;
+    font-weight:500;
+}
+
+.login-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#2ecc71,#27ae60);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(46,204,113,0.4);
+}
+
+.divider{
+    text-align:center;
+    margin:25px 0;
+    color:#999;
+    position:relative;
+}
+
+.divider::before,
+.divider::after{
+    content:'';
+    position:absolute;
+    width:40%;
+    height:1px;
+    background:#ddd;
+    top:50%;
+}
+
+.divider::before{
+    left:0;
+}
+
+.divider::after{
+    right:0;
+}
+
+.social-login{
+    display:flex;
+    gap:15px;
+}
+
+.social-login button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#f2f2f2;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.social-login button:hover{
+    background:#dff8ea;
+}
+
+.signup{
+    text-align:center;
+    margin-top:25px;
+    font-size:14px;
+}
+
+.signup a{
+    text-decoration:none;
+    color:#2ecc71;
+    font-weight:600;
+}
+
+@media(max-width:900px){
+
+.container{
+    width:90%;
+    height:auto;
+    flex-direction:column;
+}
+
+.left-side,
+.right-side{
+    width:100%;
+}
+
+.left-side{
+    height:300px;
+}
+
+.right-side{
+    padding:40px 0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-side">
+
+        <img src="c:\Users\MA mboga\Documents\149ee7985f28828cd064b6c1eceb3a7c.jpg">
+
+        <div class="overlay"></div>
+
+        <div class="text-content">
+            <h1>NATURE </h1>
+            <p>
+                Explore beautiful experiences and connect with the world in a modern way.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="right-side" style="background-color: chocolate;">
+
+        <div class="login-box">
+
+            <div class="logo">Welcome Back</div>
+
+            <p class="welcome">
+                Login to continue your journey
+            </p>
+
+            <form>
+
+                <div class="input-box">
+                    <label>Username or Email</label>
+                    <input type="text" placeholder="👤 Enter your username">
+                </div>
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" placeholder="🔑 Enter your password">
+                </div>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button class="login-btn">
+                    Login
+                </button>
+
+                <div class="divider">
+                    OR
+                </div>
+
+                <div class="social-login">
+                    <button>Google</button>
+                    <button>Facebook</button>
+                </div>
+
+                <div class="signup">
+                    Don’t have an account?
+                    <a href="#">Sign Up</a>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
